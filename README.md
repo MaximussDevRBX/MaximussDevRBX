@@ -1,4 +1,11 @@
-## Hi there 👋
+# MaximussDev
+- Hobbyist programmer & indie developer since 2018
+- Year-2 Computer Science Student in Canada
+- Local legend in Luau, I also know my way around Python and some C++
+- Working hard on something new...
+- Previously animated cutscenes for Team Escape Room on Roblox
+
+I still prefer to write code by hand, as of the time I'm writing this.  I strongly feel that it enables me to stay passionate about/immersed in the things I'm working on and the problems that I'm solving.  This serves as a future "note-to-self" to see if I stick to my stance... 😭
 
 <!--
 **MaximussDevRBX/MaximussDevRBX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
