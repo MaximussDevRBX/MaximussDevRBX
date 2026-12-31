@@ -31,7 +31,7 @@ jobs:
           #  - color_background:  Color of the background (for gif only)
           outputs: |
             dist/github-snake.svg?color_snake=#5B16C9&color_dots=#070708,#F5B5D2,#F088B7,#EA5C9C,#E42D7F
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#5B16C9&color_dots=#91919e,#F5B5D2,#F088B7,#EA5C9C,#E42D7F
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#5B16C9&color_dots=#95919E,#F5B5D2,#F088B7,#EA5C9C,#E42D7F
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9&color_background=#aaaaaa
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
